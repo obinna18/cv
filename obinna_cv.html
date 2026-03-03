@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Egenti Precious Obinna – CV</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:wght@700&display=swap');
+
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --navy: #0f2a4a;
+      --accent: #1a6ed8;
+      --light-accent: #e8f0fb;
+      --text: #1e1e2e;
+      --muted: #5a6473;
+      --border: #dce3ed;
+      --bg: #f7f9fc;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      font-size: 14px;
+    }
+
+    .page {
+      max-width: 860px;
+      margin: 40px auto;
+      background: #fff;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 32px rgba(0,0,0,0.08);
+    }
+
+    /* HEADER */
+    .header {
+      background: linear-gradient(135deg, var(--navy) 0%, #1a3a5c 100%);
+      color: #fff;
+      padding: 44px 48px 36px;
+      position: relative;
+    }
+
+    .header::after {
+      content: '';
+      position: absolute;
+      bottom: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--accent), #36c9c9);
+    }
+
+    .header h1 {
+      font-family: 'Playfair Display', serif;
+      font-size: 2.2rem;
+      letter-spacing: 0.5px;
+      margin-bottom: 4px;
+    }
+
+    .header .tagline {
+      font-size: 0.95rem;
+      color: #a8bcd4;
+      font-weight: 400;
+      margin-bottom: 18px;
+    }
+
+    .contact-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      margin-top: 12px;
+    }
+
+    .contact-item {
+      display: flex;
+      align-items: center;
+      gap: 7px;
+      font-size: 0.82rem;
+      color: #c8d8ea;
+    }
+
+    .contact-item a {
+      color: #7ec8f7;
+      text-decoration: none;
+    }
+
+    .contact-item a:hover { text-decoration: underline; }
+
+    .contact-item svg { flex-shrink: 0; }
+
+    /* BODY LAYOUT */
+    .body {
+      display: grid;
+      grid-template-columns: 1fr 280px;
+      gap: 0;
+    }
+
+    .main-col { padding: 36px 40px; border-right: 1px solid var(--border); }
+    .side-col  { padding: 36px 28px; background: #fafbfd; }
+
+    /* SECTION */
+    .section { margin-bottom: 32px; }
+    .section:last-child { margin-bottom: 0; }
+
+    .section-title {
+      font-size: 0.7rem;
+      font-weight: 700;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      color: var(--accent);
+      margin-bottom: 14px;
+      padding-bottom: 6px;
+      border-bottom: 2px solid var(--light-accent);
+    }
+
+    /* EXPERIENCE */
+    .entry { margin-bottom: 22px; }
+    .entry:last-child { margin-bottom: 0; }
+
+    .entry-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      flex-wrap: wrap;
+      gap: 4px;
+      margin-bottom: 2px;
+    }
+
+    .entry-title {
+      font-weight: 600;
+      font-size: 0.95rem;
+      color: var(--navy);
+    }
+
+    .entry-date {
+      font-size: 0.78rem;
+      color: var(--muted);
+      white-space: nowrap;
+      background: var(--light-accent);
+      padding: 2px 8px;
+      border-radius: 20px;
+    }
+
+    .entry-org {
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+
+    .entry ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .entry ul li {
+      font-size: 0.84rem;
+      color: #3a4050;
+      padding-left: 14px;
+      position: relative;
+      margin-bottom: 4px;
+    }
+
+    .entry ul li::before {
+      content: '▸';
+      position: absolute;
+      left: 0;
+      color: var(--accent);
+      font-size: 0.7rem;
+      top: 3px;
+    }
+
+    /* SUMMARY */
+    .summary-text {
+      font-size: 0.88rem;
+      color: #3a4050;
+      line-height: 1.75;
+    }
+
+    /* SIDEBAR ITEMS */
+    .side-section { margin-bottom: 28px; }
+    .side-section:last-child { margin-bottom: 0; }
+
+    .skill-category { margin-bottom: 12px; }
+    .skill-label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      color: var(--navy);
+      margin-bottom: 5px;
+    }
+
+    .skill-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 5px;
+    }
+
+    .tag {
+      background: var(--light-accent);
+      color: var(--accent);
+      font-size: 0.75rem;
+      padding: 3px 9px;
+      border-radius: 20px;
+      font-weight: 500;
+    }
+
+    .edu-item { margin-bottom: 14px; }
+    .edu-degree {
+      font-weight: 600;
+      font-size: 0.85rem;
+      color: var(--navy);
+    }
+    .edu-school {
+      font-size: 0.78rem;
+      color: var(--muted);
+    }
+    .edu-date {
+      font-size: 0.75rem;
+      color: var(--accent);
+      font-weight: 500;
+    }
+
+    .cert-item { margin-bottom: 10px; }
+    .cert-name { font-weight: 600; font-size: 0.84rem; color: var(--navy); }
+    .cert-org { font-size: 0.78rem; color: var(--muted); }
+
+    @media (max-width: 680px) {
+      .body { grid-template-columns: 1fr; }
+      .main-col { border-right: none; border-bottom: 1px solid var(--border); padding: 28px 24px; }
+      .side-col { padding: 28px 24px; }
+      .header { padding: 32px 24px 28px; }
+      .header h1 { font-size: 1.7rem; }
+      .contact-row { gap: 10px; }
+    }
+
+    @media print {
+      body { background: #fff; }
+      .page { box-shadow: none; margin: 0; border-radius: 0; }
+    }
+  </style>
+</head>
+<body>
+<div class="page">
+
+  <!-- HEADER -->
+  <div class="header">
+    <h1>Egenti Precious Obinna</h1>
+    <div class="tagline">Computer Science Student · Software Developer · Fintech Enthusiast</div>
+    <div class="contact-row">
+      <div class="contact-item">
+        <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+        Lagos, Nigeria
+      </div>
+      <div class="contact-item">
+        <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        <a href="mailto:preciousobinna260@gmail.com">preciousobinna260@gmail.com</a>
+      </div>
+      <div class="contact-item">
+        <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 01-2.18 2 19.79 19.79 0 01-8.63-3.07A19.5 19.5 0 013.07 9.8 19.79 19.79 0 01.22 1.18 2 2 0 012.22 0h3a2 2 0 012 1.72 12.84 12.84 0 00.7 2.81 2 2 0 01-.45 2.11L6.91 7.91a16 16 0 006.18 6.18l1.27-1.27a2 2 0 012.11-.45 12.84 12.84 0 002.81.7A2 2 0 0122 16.92z"/></svg>
+        +234 906 599 5498
+      </div>
+      <div class="contact-item">
+        <svg width="13" height="13" fill="currentColor" viewBox="0 0 24 24"><path d="M16 8a6 6 0 016 6v7h-4v-7a2 2 0 00-2-2 2 2 0 00-2 2v7h-4v-7a6 6 0 016-6zM2 9h4v12H2z"/><circle cx="4" cy="4" r="2"/></svg>
+        <a href="https://linkedin.com/in/obinnaegenti" target="_blank">linkedin.com/in/obinnaegenti</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- BODY -->
+  <div class="body">
+
+    <!-- MAIN COLUMN -->
+    <div class="main-col">
+
+      <!-- SUMMARY -->
+      <div class="section">
+        <div class="section-title">Professional Summary</div>
+        <p class="summary-text">
+          Computer Science student with demonstrated experience in customer service, digital design, and software development. Skilled in C++ programming, Python, graphic design, data science, and technical support with strong capabilities in communication and problem-solving. Seeking opportunities to apply technical knowledge and client-facing expertise in software development or fintech solutions.
+        </p>
+      </div>
+
+      <!-- PROFESSIONAL EXPERIENCE -->
+      <div class="section">
+        <div class="section-title">Professional Experience</div>
+
+        <div class="entry">
+          <div class="entry-header">
+            <div class="entry-title">Direct Sales Agent (DSA)</div>
+            <div class="entry-date">Sep 2025 – Present</div>
+          </div>
+          <div class="entry-org">Assets Microfinance Bank · Lagos, Nigeria (Remote)</div>
+          <ul>
+            <li>Assist customers in opening and managing financial accounts while explaining banking products and services</li>
+            <li>Maintain accurate records of transactions and customer interactions for compliance and data integrity</li>
+            <li>Develop expertise in sales processes, client engagement, and adherence to banking regulations</li>
+            <li>Build customer relationships and drive account adoption through communication and interpersonal skills</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-header">
+            <div class="entry-title">POS & Cyber Café Operations Assistant</div>
+            <div class="entry-date">Mar 2023 – Aug 2023</div>
+          </div>
+          <div class="entry-org">Jeriano Enterprise · Lagos, Nigeria</div>
+          <ul>
+            <li>Processed customer withdrawals, deposits, and transfers via POS systems</li>
+            <li>Registered and activated SIM cards in compliance with telecom regulations</li>
+            <li>Performed daily cash reconciliation and maintained accurate financial records</li>
+            <li>Provided basic technical support for computer and internet services</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- VOLUNTEER -->
+      <div class="section">
+        <div class="section-title">Volunteer Experience</div>
+
+        <div class="entry">
+          <div class="entry-header">
+            <div class="entry-title">Chapter Lead</div>
+            <div class="entry-date">2025 – Present</div>
+          </div>
+          <div class="entry-org">Data Science Nigeria (DSN) FUPRE Chapter · Effurun, Nigeria</div>
+          <ul>
+            <li>Lead chapter strategy, operations, and community engagement initiatives</li>
+            <li>Oversee event planning, partnerships, and technical program execution</li>
+            <li>Coordinate workshops and AI-focused campus events</li>
+            <li>Design digital branding materials and promotional assets for campus initiatives</li>
+          </ul>
+        </div>
+
+        <div class="entry">
+          <div class="entry-header">
+            <div class="entry-title">Campus Representative</div>
+            <div class="entry-date">2025 – Present</div>
+          </div>
+          <div class="entry-org">Cowrywise · Nigeria</div>
+          <ul>
+            <li>Represent the brand within campus community initiatives and financial literacy events</li>
+            <li>Facilitate peer discussions around savings, investment, and fintech tools</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- PROJECTS -->
+      <div class="section">
+        <div class="section-title">Academic & Personal Projects</div>
+        <div class="entry">
+          <div class="entry-header">
+            <div class="entry-title">Cionti App – Skill-Based Local Connection Platform</div>
+            <div class="entry-date">Ongoing</div>
+          </div>
+          <ul>
+            <li>Prototype-stage mobile platform for local professional networking and skill-sharing</li>
+            <li>Built with Android Studio and Firebase; targeting full launch June 2027</li>
+          </ul>
+        </div>
+        <div class="entry" style="margin-top:14px;">
+          <div class="entry-title" style="font-size:0.9rem; color:var(--navy); font-weight:600;">Other Coursework</div>
+          <ul style="margin-top:6px;">
+            <li>C++ console applications — control structures, loops, arrays, functions</li>
+            <li>Digital Logic Design — combinational and sequential circuit design</li>
+            <li>Software Usability — interface evaluation and UX analysis</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+
+    <!-- SIDEBAR -->
+    <div class="side-col">
+
+      <!-- SKILLS -->
+      <div class="side-section">
+        <div class="section-title">Skills</div>
+
+        <div class="skill-category">
+          <div class="skill-label">Languages</div>
+          <div class="skill-tags">
+            <span class="tag">C++</span>
+            <span class="tag">Python</span>
+            <span class="tag">C</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-label">Mobile & Backend</div>
+          <div class="skill-tags">
+            <span class="tag">Android Studio</span>
+            <span class="tag">Firebase</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-label">Tools & Platforms</div>
+          <div class="skill-tags">
+            <span class="tag">GitHub</span>
+            <span class="tag">Figma</span>
+            <span class="tag">Power BI</span>
+            <span class="tag">Canva</span>
+            <span class="tag">Adobe Illustrator</span>
+            <span class="tag">MS Office</span>
+          </div>
+        </div>
+
+        <div class="skill-category">
+          <div class="skill-label">Soft Skills</div>
+          <div class="skill-tags">
+            <span class="tag">Communication</span>
+            <span class="tag">Teamwork</span>
+            <span class="tag">Problem-solving</span>
+            <span class="tag">Creativity</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- EDUCATION -->
+      <div class="side-section">
+        <div class="section-title">Education</div>
+
+        <div class="edu-item">
+          <div class="edu-degree">B.Sc. Computer Science</div>
+          <div class="edu-school">Federal University of Petroleum Resources, Effurun (FUPRE)</div>
+          <div class="edu-date">Expected 2027 · 300 Level</div>
+        </div>
+
+        <div class="edu-item">
+          <div class="edu-degree">Senior Secondary Certificate (SSSC)</div>
+          <div class="edu-school">Gam International School, Lagos</div>
+          <div class="edu-date">2019 – 2022</div>
+        </div>
+
+        <div class="edu-item">
+          <div class="edu-degree">Diploma in Computer Applications</div>
+          <div class="edu-school">Metro Soft Computer Training Centre, Ojo Lagos</div>
+          <div class="edu-date">2022 · 6-Month Program</div>
+        </div>
+      </div>
+
+      <!-- CERTIFICATIONS -->
+      <div class="side-section">
+        <div class="section-title">Certifications</div>
+        <div class="cert-item">
+          <div class="cert-name">AI Bootcamp 2025</div>
+          <div class="cert-org">Data Science Nigeria · Oct 2025</div>
+          <div style="font-size:0.72rem;color:#888;margin-top:2px;">ID: DSNAI0013354</div>
+        </div>
+      </div>
+
+      <!-- INTERESTS -->
+      <div class="side-section">
+        <div class="section-title">Interests</div>
+        <div class="skill-tags" style="flex-direction:column;gap:4px;">
+          <span style="font-size:0.82rem;color:#3a4050;">📱 Mobile & Web Development</span>
+          <span style="font-size:0.82rem;color:#3a4050;">💳 Fintech & Software Systems</span>
+          <span style="font-size:0.82rem;color:#3a4050;">🎨 Graphic Design</span>
+          <span style="font-size:0.82rem;color:#3a4050;">🤖 AI & Emerging Technologies</span>
+        </div>
+      </div>
+
+    </div>
+  </div><!-- end body -->
+
+</div><!-- end page -->
+</body>
+</html>
